@@ -1,16 +1,16 @@
 # AI 生图提示词画廊
 
-收集公开分享的 AI 生图提示词与示例图：图片先压缩，提示词与图片在数据层绑定，GitHub Pages 和 Muse 空间读同一份数据，随机浏览。
+收集公开分享的 AI 生图提示词与示例图：图片先压缩，提示词与图片在数据层绑定，只做存储，不做静态页面和空间。
 
 ## 数据结构（单一数据源）
 
 ```text
-index.html              GitHub Pages 静态页：下滑加载 + 刷新随机
+
 data/prompts.json       全部条目索引（唯一数据源）
 images/<id>/001.webp.b64        主图：最长边 1024px，WebP q78，目标 ≤200KB
 images/<id>/001-thumb.webp.b64  缩略图：最长边 480px，WebP q72，目标 ≤60KB
 tools/add_prompt.py     新增条目：压缩图片 + 写入 prompts.json
-.nojekyll               让 GitHub Pages 原样发布
+
 ```
 
 为什么图片是 `.webp.b64`：Muse 的 GitHub 连接器只能推 UTF-8 文本，所以压缩后的 WebP 以 base64 文本存仓，页面运行时解码成图片。体积比原 WebP 大约 1/3，但仍远小于原图（实测 380KB 原图 → 65KB WebP → 约 87KB base64）。
@@ -55,4 +55,4 @@ python3 tools/add_prompt.py --id my-id --title 标题 --model Midjourney \
   --prompt "提示词全文" --image /path/to/photo.jpg
 ```
 
-然后把改动推送到 GitHub，Pages 与 Muse 空间自动读到新数据（刷新即随机重排）。
+然后把改动推送到 GitHub。

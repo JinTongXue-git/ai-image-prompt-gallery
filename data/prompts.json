@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated_at": "2026-12-23",
-  "count": 5,
+  "count": 23,
   "items": [
     {
       "id": "inventor-workbench-1903",
@@ -186,6 +186,670 @@
           "bytes": 92594,
           "thumb_bytes": 18026,
           "sha256": "717b4742e485e982d1d328db9dabecc404e1c96e200ff721c9629b51672a8d43",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "soviet-pool-shower-film-still",
+      "title": "苏联泳池淋浴间电影剧照",
+      "prompt": "WORKED EXAMPLE\n\n[IMAGE TYPE: cinematic film still of an empty set]\n[FOCAL POINT: a row of exposed-pipe shower heads along the back wall, beneath a small multi-pane window set high in the wall]\n[SHOT TYPE: wide shot of the shower room]\n[CAMERA ANGLE: eye level, front view]\n[LENS: 24mm, f/8, deep depth of field]\n[LIGHTING: grey daylight through the small high window is the only light; it falls down the back wall and across the wet floor; the corners go dark]\n[ENVIRONMENT: the shower room of the same 1950s Soviet swimming pool building in winter 1994: white square wall tiles streaked with black mould and rust, exposed iron shower pipes with round shower heads, a tiled floor with a central drain and shallow puddles, fallen tiles and plaster on the floor, one tap dripping]\n[COLOR GRADE: desaturated teal and bone white, cold cyan shadows, crushed blacks, almost monochrome]\n[MOOD & ATMOSPHERE: clinical, damp and sad; a room that remembers steam]\n[TECHNICAL SPECS: 35mm motion-picture camera, Kodak Vision3 250D film emulation, fine grain, soft highlight roll-off, slight vignette] --ar 16:9 --no people, figures",
+      "negative_prompt": "",
+      "model": "Midjourney V9",
+      "tags": [
+        "电影感",
+        "场景",
+        "结构化提示词",
+        "怀旧"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@ai_artworkgen",
+        "url": "https://x.com/ai_artworkgen/status/2132796065757729061"
+      },
+      "images": [
+        {
+          "file": "images/soviet-pool-shower-film-still/001.webp.b64",
+          "thumb": "images/soviet-pool-shower-film-still/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 573,
+          "bytes": 45900,
+          "thumb_bytes": 7406,
+          "sha256": "d80684cc005d356522e54060c2c8235eccf2d1560fc78cd3bae9ce5b5b7a5f67",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "mediterranean-fashion-portrait",
+      "title": "地中海时尚生活人像 JSON 提示词",
+      "prompt": "{\n  \"meta\": {\n    \"purpose\": \"Mediterranean fashion lifestyle portrait for travel visuals\",\n    \"style\": \"Bright airy summery photography, high-fashion, 8K resolution\"\n  },\n  \"composition\": {\n    \"framing\": \"three-quarter body\",\n    \"perspective\": \"slightly angled side-back\",\n    \"balance\": \"subject right of center with architecture\"\n  },\n  \"subject\": {\n    \"pose\": \"standing torso turned back, relaxed\",\n    \"expression\": \"soft smile playful confidence\",\n    \"gaze\": \"over shoulder to camera\",\n    \"hair\": \"long light brown soft waves\"\n  },\n  \"apparel\": {\n    \"top\": \"white cropped knit with open crochet flared sleeves\",\n    \"bottom\": \"high-waisted blue tiered maxi skirt\"\n  },\n  \"accessories\": {\n    \"eyewear\": \"black sunglasses on head\",\n    \"bag\": \"dark red shoulder tote on back\",\n    \"handheld\": \"disposable coffee cup\"\n  },\n  \"environment\": {\n    \"setting\": \"whitewashed Mediterranean street\",\n    \"materials\": \"stucco walls, blue door/window frames, stone pavement\",\n    \"elements\": \"pink bougainvillea flowers\"\n  },\n  \"lighting\": {\n    \"type\": \"natural daylight\",\n    \"direction\": \"top-right sunlight\",\n    \"shadows\": \"defined on wall/ground\"\n  },\n  \"negative\": [\"distractions\", \"blurry background\", \"low contrast\", \"artifacts\"]\n}",
+      "negative_prompt": "",
+      "model": "Nano Banana Pro",
+      "tags": [
+        "人像",
+        "时尚",
+        "JSON提示词",
+        "旅行"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@ai_with_shah",
+        "url": "https://x.com/ai_with_shah/status/2022905641422196997"
+      },
+      "images": [
+        {
+          "file": "images/mediterranean-fashion-portrait/001.webp.b64",
+          "thumb": "images/mediterranean-fashion-portrait/001-thumb.webp.b64",
+          "width": 571,
+          "height": 1024,
+          "bytes": 68144,
+          "thumb_bytes": 18218,
+          "sha256": "729476f2572077ac6a229e0688a77cee0fb50dba1144d84256db742dd9894bd3",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/mediterranean-fashion-portrait/002.webp.b64",
+          "thumb": "images/mediterranean-fashion-portrait/002-thumb.webp.b64",
+          "width": 571,
+          "height": 1024,
+          "bytes": 61970,
+          "thumb_bytes": 15630,
+          "sha256": "bcf6a0f85f081c63677e987aa40e683ae7358a29e99a0ba52d09e075c8bfaf23",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "serum-bottle-studio-shot",
+      "title": "精华瓶影棚产品图",
+      "prompt": "IMAGE: A single cylindrical serum bottle is positioned slightly right of center in the frame, diagonally tilted from the upper right toward the lower left, creating a bottom-weighted composition with most visual mass concentrated in the lower middle of the image; the camera presents a three-quarter front view of the bottle, with the front label and a slight portion of its right side visible, viewed from slightly above eye level and angled downward, as if the camera is hovering just above the subject; the bottle appears suspended mid-air, gripped near its neck by a black mechanical clamp that enters from the upper right corner, partially cropped by the frame edge so that the top and rightmost portions of the clamp extend beyond the border; the bottle’s cylindrical body has rounded edges and a smooth, matte label surface, while the cap is also cylindrical with a flat top, and the entire form is oriented diagonally, pointing toward the lower left corner; thick, glossy green liquid coats the upper portion of the bottle and cap, forming viscous drips that curve downward under gravity, with rounded edges and reflective highlights indicating a semi-transparent, gel-like texture; the clamp consists of angular, geometric components—rectangular arms and jointed segments with sharp edges—forming a rigid, industrial silhouette around the bottle’s neck, its matte black surface absorbing most of the light and appearing nearly featureless; the environment is a seamless, uniform light-grey background with no visible horizon or texture, creating a clean, studio-like setting with no foreground or background objects besides the clamp and bottle; the camera perspective feels close to medium-close distance with minimal perspective distortion, suggesting a normal to slightly telephoto focal length; focus is sharp across both the clamp and the bottle, with no noticeable depth-of-field blur, giving the image a crisp, product-catalog clarity; lighting is hard and directional from the upper left, producing bright specular highlights along the bottle’s curved surface and the glossy green liquid, while casting deep, dense shadows across the clamp, which reads as a near-black silhouette; the light creates subtle reflections on the bottle’s smooth surfaces and accentuates the thickness of the dripping liquid; effects include high contrast between the white label, black clamp, and grey background, with clean edges, minimal visible grain, and a slightly stylized color grade that emphasizes the green liquid as the only saturated accent; the color palette is restrained—neutral grey background, black clamp, white label, and a vivid green liquid—creating a cool, clinical, high-contrast atmosphere; there is no visible haze, dust, or motion blur, and the scene appears entirely static and controlled. TEXT: Title: “THE RETINOL SERUM”; Body: “TRANSFORMATIVE VITAMIN A COMPLEX”; Other: “30 ML / 1.0 FL OZ”.",
+      "negative_prompt": "",
+      "model": "Nano Banana",
+      "tags": [
+        "产品",
+        "影棚",
+        "广告"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@ai_artdirector",
+        "url": "https://x.com/ai_artdirector/status/2019561666783146438"
+      },
+      "images": [
+        {
+          "file": "images/serum-bottle-studio-shot/001.webp.b64",
+          "thumb": "images/serum-bottle-studio-shot/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 664,
+          "bytes": 23616,
+          "thumb_bytes": 7462,
+          "sha256": "55ae453caa053f0f7692057727da5b026168020eef65ec5629df74833c70afff",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "critter-manga-grid",
+      "title": "小动物四格漫画条",
+      "prompt": "2x2 manga grid, 16:9, four separate one-page manga strips, each starring an original critter character on a cozy everyday adventure.\n\nCHARACTER SEEDS (each locked across every panel of its strip):\n1. A tiny raccoon kit, a scrappy snack thief, with a wolf-cut tuft of fur and a cracked orange visor. Palette: charcoal, cream and slate, with a tangerine accent in the eyes and the visor.\n2. A round hamster, a sleepy night-shift worker, with one stubborn ahoge fur curl and headphones that never come off. Palette: honey, white and navy, with a mint accent in the eyes and the headphone cord.\n3. A fennec fox kit, an anxious café barista, with huge ears and a bone hairpin clipped to one of them. Palette: sand, brown and ivory, with a cherry-red accent in the eyes and a tiny apron.\n4. A baby otter, a daydreaming last-train commuter, with a slicked undercut and a braided tail ribbon. Palette: cocoa, sky blue and white, with a gold accent in the eyes and the ribbon.\n\nEach character's eye shape, highlight count and highlight position stay identical in every panel. Every character is original, with no existing franchise likeness.\n\nSTRIP BEATS (one mundane object anchors each strip):\n1. A 3am convenience store, where the raccoon reaches for the last melting ice pop.\n2. Morning rush, with the hamster racing a dying phone battery.\n3. A busy café, where the fox's latte art keeps collapsing.\n4. The last train home, where the otter loses a stamp card out the window.\n\nPAGE RULES: Each strip has 4 to 6 panels and builds to one emotional turn. The turn panel takes up 40% of the page, as a big reaction close-up with focus lines and a blank background. Tilted panels show panic, and borderless panels show daydreams. Each strip has one recurring background gag, a tiny snail sneaking into every panel. The reading flow runs right to left in a Z-path.\n\nRENDER: mono-manga, black and white ink with 10%, 30% and 50% screentone and solid black for shadow mass. Hatching appears only for shock or embarrassment, and speed lines show motion. Sound effects are drawn as deformed artwork shapes, not lettering. Crisp line-weight hierarchy, professional B5 manga page quality.\n\nNo speech bubbles, no words, no text, no lettering, no watermark.",
+      "negative_prompt": "",
+      "model": "Nano Banana 2.1",
+      "tags": [
+        "漫画",
+        "分格",
+        "动物",
+        "角色一致性"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@JasonHeatony7",
+        "url": "https://x.com/JasonHeatony7/status/2123218800774414456"
+      },
+      "images": [
+        {
+          "file": "images/critter-manga-grid/001.webp.b64",
+          "thumb": "images/critter-manga-grid/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 572,
+          "bytes": 142200,
+          "thumb_bytes": 36020,
+          "sha256": "06ef33e5bce53938dcf4636072be4a47b3e759abc14f3602f15fa388e8147ee6",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "luxury-ice-cream-photo",
+      "title": "奢华冰淇淋高速摄影",
+      "prompt": "{\n  \"master_prompt\": {\n    \"scene_type\": \"high-speed cinematic luxury ice cream photography\",\n    \"product\": {\n      \"type\": \"ultra-premium handcrafted vanilla bean ice cream\",\n      \"brand_name\": \"optional / no visible branding\",\n      \"container\": \"elegant matte black ceramic bowl with subtle gold rim\",\n      \"texture_detail\": \"silky smooth scoops with visible Madagascar vanilla bean specks\"\n    },\n    \"composition\": {\n      \"action\": \"dramatic slow-motion scoop drop captured mid-air\",\n      \"surrounding_elements\": [\n        \"velvety caramel sauce cascading in glossy ribbons\",\n        \"liquid chocolate splash frozen mid-motion\",\n        \"gold flakes delicately dispersing in air\",\n        \"roasted almond shards suspended dynamically\",\n        \"fine powdered sugar mist glowing in soft light\"\n      ],\n      \"placement\": \"centered hero bowl on polished black marble with sharp reflection\"\n    },\n    \"lighting\": {\n      \"style\": \"luxury studio dessert lighting\",\n      \"effects\": [\n        \"soft rim lighting defining scoop curves\",\n        \"warm directional key light enhancing creamy texture\",\n        \"subtle top light creating gloss on caramel and chocolate\",\n        \"gentle backlight for depth and atmosphere\"\n      ]\n    },\n    \"color_palette\": {\n      \"background\": \"deep charcoal fading into warm amber bokeh\",\n      \"accents\": \"creamy ivory, molten caramel gold, rich dark chocolate brown, matte black, subtle gold highlights\"\n    },\n    \"technical_specs\": {\n      \"camera\": \"macro lens, slight low angle for premium dominance\",\n      \"shutter\": \"ultra-fast freeze-motion capture\",\n      \"depth_of_field\": \"shallow focus on front scoop texture, soft blur on flying elements\",\n      \"quality\": \"8K resolution, ultra-photorealistic texture detailing\"\n    }\n  }\n}",
+      "negative_prompt": "",
+      "model": "Nano Banana Pro",
+      "tags": [
+        "美食",
+        "产品",
+        "JSON提示词",
+        "广告"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@j_smeaton99",
+        "url": "https://x.com/j_smeaton99/status/2028837432473350160"
+      },
+      "images": [
+        {
+          "file": "images/luxury-ice-cream-photo/001.webp.b64",
+          "thumb": "images/luxury-ice-cream-photo/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 110580,
+          "thumb_bytes": 34698,
+          "sha256": "ee965bd313bc8278c4d98309b3a3fa346d8a3891df379bf1aa021d73ba0fbbaa",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/luxury-ice-cream-photo/002.webp.b64",
+          "thumb": "images/luxury-ice-cream-photo/002-thumb.webp.b64",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 114446,
+          "thumb_bytes": 36378,
+          "sha256": "e7e548cb8c7050af7e3df4ef2b8b70bf8a85061340f9148085e0b2472290b993",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "pastel-donut-infographic",
+      "title": "粉彩甜甜圈信息图海报",
+      "prompt": "UNIVERSAL PROMPT - PASTEL GOURMET DONUT INFOGRAPHIC POSTER\n\nCreate an ultra-realistic, beautifully designed gourmet donut promotional infographic poster featuring [DONUT FLAVOUR / THEME]. Generate everything entirely from text, without requiring a reference image.\n\n1. MAIN SUBJECT\n\nDisplay one large, freshly baked, appetizing ring donut in the centre, topped with a generous, glossy, flavour-specific icing. Add realistic toppings such as fresh fruits, mint leaves, chocolate chips, sprinkles or other ingredients that complement the selected flavour.\n\nThe donut should look incredibly delicious, with detailed golden-brown dough, soft texture, creamy icing, natural highlights and realistic food photography.\n\n2. POSTER DESIGN\n\nUse a clean, playful pastel aesthetic with a warm white background, soft pink, mint green and baby-blue abstract corner shapes. Add delicate botanical illustrations, tiny decorative doodles, stars and subtle hand-drawn elements.\n\n3. TYPOGRAPHY & INFORMATION\n\nAt the top, display a large, bold, rounded headline featuring the donut flavour, followed by a short, playful tagline.\n\nAdd small handwritten-style annotations around the donut, using elegant curved arrows to identify its ingredients and features. Include details such as:\n\n- Main icing or glaze\n- Fresh toppings\n- Dough texture\n- Special ingredients\n\nAdd subtle promotional text such as \"Fresh Daily\" and a tiny bakery-style branding footer.\n\n4. VISUAL QUALITY\n\nPremium commercial food photography, photorealistic textures, soft natural lighting, vibrant yet balanced pastel colours, beautiful composition, crisp typography, polished editorial infographic design.\n\nFORMAT: 1:1 square poster, high resolution, suitable for Instagram carousel posts.\n\nIMPORTANT: Automatically adapt the ingredients, icing colour, toppings, annotations, headline and tagline to the selected flavour. Ensure all text is correctly spelled, readable and professionally positioned. Each generated poster should have a consistent visual identity while featuring a distinctly different donut flavour.",
+      "negative_prompt": "",
+      "model": "GPT Image 2.5",
+      "tags": [
+        "海报",
+        "美食",
+        "信息图",
+        "模板"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@Goodmanprotocol",
+        "url": "https://x.com/Goodmanprotocol/status/2116856596928303163"
+      },
+      "images": [
+        {
+          "file": "images/pastel-donut-infographic/001.webp.b64",
+          "thumb": "images/pastel-donut-infographic/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 165150,
+          "thumb_bytes": 42796,
+          "sha256": "2376886a725ccdb6e2d8796c5e2bdbf773468e88417994f95bf870dba39a6044",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/pastel-donut-infographic/002.webp.b64",
+          "thumb": "images/pastel-donut-infographic/002-thumb.webp.b64",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 177674,
+          "thumb_bytes": 47694,
+          "sha256": "c7df39791fe9ba0c6a8affa2a94356ae88240667866a6c5133e7415fc0f7e73d",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "bubur-ayam-storyboard",
+      "title": "九宫格烹饪分镜信息图",
+      "prompt": "Create a wide 9-panel cinematic storyboard infographic poster showing a young Western woman cooking authentic Indonesian bubur ayam in a cozy street-food inspired kitchen.\nThe storyboard must feel like a professional film-production previsualization sheet used for commercial shoots.\nSTRICT STORYBOARD RULES\n\nEXACTLY 9 PANELS ONLY\n\nLayout MUST be a clean 3x3 grid\nEach panel MUST be clearly separated with thin black borders\nEvery panel MUST contain:\npanel number\nbold cinematic scene title\n1–3 short production bullet points\nFollow the sequence EXACTLY from Panel 1 to Panel 9\n\nMaintain the SAME girl throughout all panels\nKeep consistent wardrobe, lighting, hairstyle, kitchen environment, and food appearance\nUse smooth cinematic continuity between frames\nNO random extra objects\nNO anime/cartoon style\nNO text outside storyboard layout\nMaintain realistic food proportions and cooking actions\nMake it look like a premium Netflix food documentary mixed with luxury commercial cinematography\nVISUAL STYLE\nRealistic photography aesthetic\nWarm cinematic morning lighting\nSoft golden highlights\n\nIndonesian street-food atmosphere blended with modern Western kitchen styling\n\nShallow depth of field\nSteam and food textures highly visible\nNatural kitchen realism\nHigh-end food-commercial composition\nRich warm color palette:\ngolden browns\ncreamy whites\nrich reds\nfresh greens\nwarm wood tones\nUltra detailed food textures\n4K realism\nSmooth cinematic storytelling\nSTORYBOARD SEQUENCE\n\nPANEL 1 — “Morning Preparation”\nYoung blonde Western woman enters a cozy Indonesian-inspired kitchen carrying fresh ingredients.\nwarm sunrise light\ningredients on wooden counter\ncinematic establishing shot\nPANEL 2 — “The Bubur Pot”\nClose-up of large steaming pot of chicken porridge cooking slowly.\nThe woman stirs the thick porridge with a metal ladle.\ndramatic steam\n\nmacro food detail\n\nwarm kitchen glow\n\nPANEL 3 — “Careful Seasoning”\n\nThe woman adds spices and seasoning into the bubbling porridge.\nfocused cooking expression\nshallow depth of field\n\ncinematic hand close-up\n\nPANEL 4 — “Pouring the Porridge”\nSlow-motion cinematic shot of thick porridge being poured into a white ceramic bowl.\n\nglossy texture\nsteam rising beautifully\nsmooth pouring motion\n\nPANEL 5 — “Preparing Toppings”\n\nClose-up montage of the woman preparing toppings:\nshredded chicken, chopped scallions, fried shallots, crackers, soybeans.\n\norganized ingredients\npremium food styling\nvibrant colors\n\nPANEL 6 — “Topping Assembly”\n\nDynamic cinematic shot of toppings dropping into the bowl one by one.\n\nslow-motion ingredients\nfloating food particles\nluxurious commercial framing\n\nPANEL 7 — “Golden Broth Finish”\n\nGolden chicken broth poured over the bowl while sambal is added carefully on the side.\nrich liquid ripples\n\nwarm reflections\ncinematic rotation feel\nPANEL 8 — “Final Food Presentation”\n\nThe completed bubur ayam placed on a wooden table.\nThe woman proudly adjusts the bowl presentation.\n\nbeautiful steam\n\ncrispy textures visible\nelegant food-commercial composition\nPANEL 9 — “Hero Shot”\n\nFinal cinematic hero frame.\nThe Western woman sits beside the finished bubur ayam smiling softly toward camera in warm morning light.\n\npremium advertisement feel\n\nshallow depth of field\nluxurious Netflix documentary aesthetic\ndramatic focus pull\n\nclean cinematic ending frame\n\nDESIGN NOTES\nWide infographic aspect ratio\n\nClean white or light cream background around grid\nThin black storyboard borders\nBold black typography\n\nMinimal elegant production-design layout\n\nEach panel should visually connect smoothly like film scenes\nMake the storyboard feel professionally directed and strictly planned\n\nHighly cinematic and realistic, not cartoonish\nPremium food-advertisement atmosphere throughout",
+      "negative_prompt": "",
+      "model": "GPT Image",
+      "tags": [
+        "分镜",
+        "信息图",
+        "美食",
+        "九宫格"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@Just_sharon7",
+        "url": "https://x.com/Just_sharon7/status/2053381568488755296"
+      },
+      "images": [
+        {
+          "file": "images/bubur-ayam-storyboard/001.webp.b64",
+          "thumb": "images/bubur-ayam-storyboard/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 576,
+          "bytes": 116424,
+          "thumb_bytes": 30444,
+          "sha256": "894662339fdbc4f16572f80db97849e96e883aecc9265e0e4953086413ac6d5f",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "xianxia-fairy-corridor",
+      "title": "古风仙侠女主风铃回廊",
+      "prompt": "9:16 竖版，古风仙侠灵动女主写真，写实偏精修角色海报风格，东方仙宫氛围，画面高级、明亮、通透、梦幻。画面主体是一位年轻成年东方女性，视觉年龄约 20–28 岁，精致东方淡颜，小巧流畅的鹅蛋脸，杏眼明亮清澈，眼尾微微舒展，神情温柔灵动，带很浅的笑意，气质清雅、明亮、温柔、仙气。肌肤白皙细腻，面部干净通透，妆容为杏粉温柔妆，妆感精致，腮红自然柔和，眼妆清透细腻，整体显得柔美但不甜腻。 发型为黑色柔顺长发半披半挽，发丝顺滑浓密，少量发丝被风轻轻带起。头饰华丽精致，采用浅金结构、白玉与青玉花饰、珍珠流苏、玉石点缀，耳饰为细长玉坠与珍珠垂饰。服装为古偶女主式层叠纱裙，玉绿白金系配色，以浅玉绿、乳白、月白为主，辅以浅金刺绣与细致金边，面料轻盈柔软，带半透明纱袖与层叠外纱，刺绣细腻，腰间有精致配饰，整体华丽但清雅。 人物站在风铃回廊之中，回廊为深色木质结构与精致雕花屋檐，悬挂多只浅青玉色的玉铃、玉钟与流苏风铃。人物身体三分之二侧向镜头，镜头捕捉大半身，一只手自然抬起，轻轻拨动身旁的玉风铃流苏，动作轻柔自然，不夸张摆拍，另一只手自然放松。人物目光轻轻看向镜头，整体姿态灵动自然。 走廊外的背景不是虚化近景庭院，而是清晰可见的天上仙宫、无边云海、远处天庭楼阁与高空宫阙群。远景为白玉天宫、金顶楼阁、云中宫门、层叠天庭建筑群，漂浮在大面积洁白云海之上，天空晴朗明亮，远处仙宫细节清楚可见，不再模糊。整体形成“回廊近景 + 云海仙宫远景”的宏大空间关系。 光线为午后暖白柔光，轻微侧逆光，人物面部细腻明亮，发丝边缘光干净，风铃、发饰、耳饰与服装金边有细碎高光。整体画面要求高精度、高完成度、写实感强、人物为绝对视觉中心，同时保留仙宫云海背景的开阔感与梦幻感，避免过重 CG 感，避免廉价仙侠感。",
+      "negative_prompt": "",
+      "model": "GPT Image 2",
+      "tags": [
+        "古风",
+        "仙侠",
+        "人像",
+        "海报"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@liyue_ai",
+        "url": "https://x.com/liyue_ai/status/2086125950299975724"
+      },
+      "images": [
+        {
+          "file": "images/xianxia-fairy-corridor/001.webp.b64",
+          "thumb": "images/xianxia-fairy-corridor/001-thumb.webp.b64",
+          "width": 576,
+          "height": 1024,
+          "bytes": 89076,
+          "thumb_bytes": 23046,
+          "sha256": "673f6f5ae3926fb23bdf967506b5bf6fdbd726f3aa123dd5b0d3901c029c51f4",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "geometry-window-poster",
+      "title": "几何窗口穿越设计海报",
+      "prompt": "请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用 3:4 竖版构图，上下两个区域高度严格 1:1，各占画面 50%。\n\n上半部分保留原始照片，保持主体结构、真实质感、自然光影和原有色彩氛围，仅进行轻微高级摄影调色，使其具有高端品牌广告、艺术杂志与展览视觉的精致质感。为适配画幅，可自然扩展天空、地面或环境背景，主体本身保持不变。\n\n下半部分提取照片中最具识别性的**主体、轮廓、姿态与叙事关系**，重构为具有高级商业审美的极简视觉海报。核心语言是 **“真实物象穿越几何情绪窗口”**：在画面中设置一个窄长、克制、低饱和的几何色块，作为视觉锚点与空间容器。**色块方向不固定，可为横向、竖向或斜向**，根据主体的重心、动作方向、轮廓走势与版面节奏自然决定。主体以真实摄影感或精致写实方式进入色块之中，并局部越界、破框、伸出或穿过边界，形成自然生长感、空间穿透感与留白呼吸感。\n\n构图保持极简、清晰、平衡，以几何色块、主体越界关系和大面积留白建立秩序。主体可居中、偏心、纵向生长或横向舒展，但始终保持单一焦点。背景以白色、浅灰或极浅暖色为主，可加入极轻微的文化纹样、线性图形、地形线、水波线、光影轮廓或抽象符号，作为若隐若现的辅助层次。\n\n配色从上方照片中提取最有辨识度、最有精气神的颜色关系，转化为**浅色几何窗口 + 真实主体色彩 + 极少量中性色排版**的高级系统。色块颜色可柔化为雾蓝、浅青、米白、淡粉、暖灰、浅金或其他与原图气质一致的浅色调，整体轻盈、干净、现代、精致。\n\n文字作为版式结构的一部分自然介入。可从照片的主题、情绪、动作、状态或象征意义中提炼一个简短英文标题，并搭配少量副标题、地点、状态词或微型注释。标题可横排、竖排或沿色块与主体关系排布，辅助信息以小字号、细字重、舒展字距规整排列，使其呈现高端地产、奢侈品、美学杂志或节气视觉般的高级编辑感。\n\n整体气质强调**东方留白、现代秩序、自然生命力与高级商业美感**。无论主体是人物、动物、植物、建筑、器物、食物、交通工具或自然景观，都应保持真实摄影与几何情绪窗口之间清晰、优雅、可迁移的视觉呼应。请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用 3:4 竖版构图，上下两个区域高度严格 1:1，各占画面 50%。\n\n上半部分保留原始照片，保持主体结构、真实质感、自然光影和原有色彩氛围，仅进行轻微高级摄影调色，使其具有高端品牌广告、艺术杂志与展览视觉的精致质感。为适配画幅，可自然扩展天空、地面或环境背景，主体本身保持不变。\n\n下半部分提取照片中最具识别性的**主体、轮廓、姿态与叙事关系**，重构为具有高级商业审美的极简视觉海报。核心语言是 **“真实物象穿越几何情绪窗口”**：在画面中设置一个窄长、克制、低饱和的几何色块，作为视觉锚点与空间容器。**色块方向不固定，可为横向、竖向或斜向**，根据主体的重心、动作方向、轮廓走势与版面节奏自然决定。主体以真实摄影感或精致写实方式进入色块之中，并局部越界、破框、伸出或穿过边界，形成自然生长感、空间穿透感与留白呼吸感。\n\n构图保持极简、清晰、平衡，以几何色块、主体越界关系和大面积留白建立秩序。主体可居中、偏心、纵向生长或横向舒展，但始终保持单一焦点。背景以白色、浅灰或极浅暖色为主，可加入极轻微的文化纹样、线性图形、地形线、水波线、光影轮廓或抽象符号，作为若隐若现的辅助层次。\n\n配色从上方照片中提取最有辨识度、最有精气神的颜色关系，转化为**浅色几何窗口 + 真实主体色彩 + 极少量中性色排版**的高级系统。色块颜色可柔化为雾蓝、浅青、米白、淡粉、暖灰、浅金或其他与原图气质一致的浅色调，整体轻盈、干净、现代、精致。\n\n文字作为版式结构的一部分自然介入。可从照片的主题、情绪、动作、状态或象征意义中提炼一个简短英文标题，并搭配少量副标题、地点、状态词或微型注释。标题可横排、竖排或沿色块与主体关系排布，辅助信息以小字号、细字重、舒展字距规整排列，使其呈现高端地产、奢侈品、美学杂志或节气视觉般的高级编辑感。\n\n整体气质强调**东方留白、现代秩序、自然生命力与高级商业美感**。无论主体是人物、动物、植物、建筑、器物、食物、交通工具或自然景观，都应保持真实摄影与几何情绪窗口之间清晰、优雅、可迁移的视觉呼应。\n```",
+      "negative_prompt": "",
+      "model": "GPT Image 2",
+      "tags": [
+        "海报",
+        "转绘",
+        "几何",
+        "设计"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@xiaoxiaodong",
+        "url": "https://x.com/xiaoxiaodong01/status/2090415726813393008"
+      },
+      "images": [
+        {
+          "file": "images/geometry-window-poster/001.webp.b64",
+          "thumb": "images/geometry-window-poster/001-thumb.webp.b64",
+          "width": 768,
+          "height": 1024,
+          "bytes": 63798,
+          "thumb_bytes": 13504,
+          "sha256": "e1676a8ddc627c35d195c73f0a3956cb6603f25c35e4d23b511c66269dc934e4",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/geometry-window-poster/002.webp.b64",
+          "thumb": "images/geometry-window-poster/002-thumb.webp.b64",
+          "width": 768,
+          "height": 1024,
+          "bytes": 121094,
+          "thumb_bytes": 24760,
+          "sha256": "bb4380805b1f38d376ff035613baab8b0f6ecbbc08f6807b997e7f7ab34c3a24",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "oref-action-portrait",
+      "title": "OREF 动作人像结构模板",
+      "prompt": "PROMPT STRUCTURE: \nportrait photography, [perspective], [subject description], [action/body position]. white studio with soft lighting and shadows. high precision 85 mm photography --ar 3:4 --p --ow 150  \n\nEX PROMPT: \nportrait photography, medium shot, man with red beard and bald head wearing a white t-shirt, arm raised holding a beer bottle, beer bottle touching lips. white studio with soft lighting. high precision 85 mm photography --ar 3:4 --profile 4luohh5 --ow 150",
+      "negative_prompt": "",
+      "model": "Midjourney",
+      "tags": [
+        "人像",
+        "模板",
+        "OREF",
+        "影棚"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@Ror_Fly",
+        "url": "https://x.com/Ror_Fly/status/1920485838086959507"
+      },
+      "images": [
+        {
+          "file": "images/oref-action-portrait/001.webp.b64",
+          "thumb": "images/oref-action-portrait/001-thumb.webp.b64",
+          "width": 776,
+          "height": 1024,
+          "bytes": 81368,
+          "thumb_bytes": 20556,
+          "sha256": "a9ba3b98085f3af16200cf4a939c9bfec59586d698af16ef6afbea8b85860eb5",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "sailor-1940s-portrait",
+      "title": "1940 年代水手黑白人像",
+      "prompt": "Produce a realistic photograph of a 1940s sailor on a ship’s deck, taken with a rangefinder camera, 50mm lens, f/8 aperture, 1/100s shutter speed, and ISO 200 black-and-white film for sharp contrast. The lighting is bright midday sunlight reflecting off the ocean, creating harsh highlights and deep shadows. The angle is a close-up portrait, slightly tilted for drama, capturing the sailor’s weathered face. The photograph is grayscale with a vignette effect, faded edges, and a large scratch running vertically on the left side. Small tears and chemical stains are visible, with a curled corner, suggesting it was carried in a wallet for years.",
+      "negative_prompt": "",
+      "model": "通用生图",
+      "tags": [
+        "人像",
+        "黑白",
+        "复古",
+        "摄影"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@CarolynIott",
+        "url": "https://x.com/CarolynIott/status/1964705215539757231"
+      },
+      "images": [
+        {
+          "file": "images/sailor-1940s-portrait/001.webp.b64",
+          "thumb": "images/sailor-1940s-portrait/001-thumb.webp.b64",
+          "width": 771,
+          "height": 1024,
+          "bytes": 96608,
+          "thumb_bytes": 17068,
+          "sha256": "b425df58e812237b31ecac52be1ee82fa0dbeae559782af84db01d26f7936ddf",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/sailor-1940s-portrait/002.webp.b64",
+          "thumb": "images/sailor-1940s-portrait/002-thumb.webp.b64",
+          "width": 771,
+          "height": 1024,
+          "bytes": 97770,
+          "thumb_bytes": 17842,
+          "sha256": "1480e8731f73325f3f2d381e1bb15f808a77a7ee45a3418256fe435c40d04520",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "chromatic-waves-hotel",
+      "title": "未来彩色波浪酒店餐厅",
+      "prompt": "hotel restaurant interior design, in the style of futuristic chromatic waves, intricate ceiling designs, fluid lines, dark gray, black and white, aluminum, decorative lines, luxurious and spacious --ar 16:9 --v 5.1",
+      "negative_prompt": "",
+      "model": "Midjourney V5.1",
+      "tags": [
+        "室内",
+        "建筑",
+        "未来感"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@_Borriss_",
+        "url": "https://x.com/_Borriss_/status/1657428230343647233"
+      },
+      "images": [
+        {
+          "file": "images/chromatic-waves-hotel/001.webp.b64",
+          "thumb": "images/chromatic-waves-hotel/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 574,
+          "bytes": 55350,
+          "thumb_bytes": 16750,
+          "sha256": "d57b0b4172141171caa2b2c4afd0e61c56fbce3c680ca4b37570dbb62d4924b2",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "split-level-studio-apartment",
+      "title": "复式小公寓室内全景",
+      "prompt": "{\n  \"prompt\": \"A highly detailed, photorealistic vertical wide shot of a cozy, modern split-level studio apartment. The composition captures the full height of the room, featuring a loft bedroom on the upper level with a bed, white linens, and a sleek metal railing. A light wooden staircase ascends on the right side. Below the loft is a compact kitchenette with white cabinets. The main living area in the foreground features a comfortable white L-shaped sectional sofa, a round wooden coffee table with a cup, and a television on a low stand playing a colorful cartoon. The defining feature is the large glass patio doors at the back, revealing a lush garden scene with heavy rain falling, creating visible streaks on the glass and a moody, cool atmosphere outside that contrasts with the warm, inviting tungsten lighting inside. The floor is light oak wood. Decor includes potted plants, wall sconces, and framed art. The image quality is 8K, sharp, and resembles high-end architectural photography.\",\n  \"subject\": \"A cozy, modern split-level studio apartment featuring a loft bedroom overlooking a living area with a rainy garden view.\",\n  \"style\": \"Photorealistic architectural photography / High-end 3D Interior Visualization\",\n  \"lighting\": \"Mixed lighting; warm interior tungsten recessed lights and sconces contrasting with cool, diffuse natural light from the rainy exterior.\",\n  \"colors\": \"Warm neutrals, beige, cream, light oak wood, soft white, with accents of green plants and cool grey rain.\",\n  \"composition\": \"Vertical wide-angle shot capturing two levels: the upper loft bed and the lower living room, framed by the staircase and patio doors.\",\n  \"environment\": \"Indoor residential space during a heavy rainstorm visible through large glass doors.\",\n  \"mood\": \"Cozy, sheltering, peaceful, hygge, relaxing.\",\n  \"technicalQuality\": \"8K resolution, sharp focus, high dynamic range, architectural digest quality.\",\n  \"subjectDetails\": {\n    \"mainSubject\": \"Split-level studio apartment interior\",\n    \"subjectType\": \"Architecture / Interior Design\",\n    \"accessories\": \"Potted plants, framed artwork, books, decorative plates, coffee cup on table\",\n    \"action\": \"Rain falling heavily outside, cartoon playing on the television\",\n    \"appearance\": \"Modern, clean lines, space-saving design\",\n    \"scale\": \"Architectural scale\"\n  },\n  \"lightingDetails\": {\n    \"lightType\": \"Mixed: Artificial warm interior lights and natural overcast daylight\",\n    \"direction\": \"Overhead (interior), Back/Side (window light)\",\n    \"quality\": \"Soft, diffused, cozy interior glow vs. flat exterior light\",\n    \"highlights\": \"Reflections on the TV screen, sheen on the wooden floor, glow from wall sconces\",\n    \"lightingSetup\": \"Ambient interior fill with window backlighting\",\n    \"shadows\": \"Soft, ambient occlusion under furniture\",\n    \"temperature\": \"Warm (2700K) interior, Cool (6500K) exterior\",\n    \"timeOfDay\": \"Daytime, overcast/stormy\"\n  },\n  \"colorAnalysis\": {\n    \"dominantColors\": [\n      \"#E8E0D5\",\n      \"#8B5A2B\",\n      \"#FFFFFF\",\n      \"#4A5D45\",\n      \"#708090\"\n    ],\n    \"colorPalette\": \"Analogous warm neutrals with complementary cool exterior\",\n    \"saturation\": \"Moderate, natural tones\",\n    \"accentColors\": \"Green plants, colorful cartoon on TV\",\n    \"colorGrading\": \"Natural with a warm/cool contrast split\",\n    \"colorScheme\": \"Warm neutrals\",\n    \"contrast\": \"Medium contrast, balanced exposure\",\n    \"temperature\": \"Balanced warm interior/cool exterior\"\n  },\n  \"compositionDetails\": {\n    \"cameraAngle\": \"Eye-level / Slight high angle to show floor plan\",\n    \"shotType\": \"Wide interior shot\",\n    \"depthOfField\": \"Deep f/11 (everything in focus)\",\n    \"background\": \"Rainy garden visible through glass doors\",\n    \"focalLength\": \"24mm wide angle\",\n    \"foreground\": \"Living room area with sofa and coffee table\",\n    \"framingElements\": \"Staircase on right, wall on left frame the central view\",\n    \"leadingLines\": \"Staircase steps, floorboards, railing lines\",\n    \"midground\": \"Kitchenette and patio doors\",\n    \"negativeSpace\": \"Balanced usage\",\n    \"perspective\": \"Two-point perspective\",\n    \"ruleOfThirds\": \"Loft occupies top third, living area bottom two-thirds\",\n    \"symmetry\": \"Asymmetrical balance\"\n  },\n  \"texturesAndMaterials\": {\n    \"textures\": [\n      \"smooth wood\",\n      \"soft fabric\",\n      \"glass\",\n      \"metal railing\",\n      \"plush rug\"\n    ],\n    \"materials\": [\n      \"light oak flooring\",\n      \"white drywall\",\n      \"glass panes\",\n      \"linen bedding\",\n      \"leather or fabric sofa\"\n    ],\n    \"fabricDetails\": \"Cream colored upholstery, white bedding\",\n    \"surfaceDetails\": \"Rain streaks on glass, wood grain on floor\"\n  },\n  \"environmentDetails\": {\n    \"locationType\": \"Interior, Studio Apartment\",\n    \"setting\": \"Modern urban or suburban home\",\n    \"atmosphere\": \"Cozy refuge from the storm\",\n    \"backgroundElements\": [\n      \"Garden\",\n      \"Rain\",\n      \"Trees\",\n      \"Patio tiles\"\n    ],\n    \"season\": \"Spring or Summer (greenery visible)\",\n    \"timeContext\": \"Contemporary\",\n    \"weather\": \"Heavy rain\"\n  },\n  \"artisticStyle\": {\n    \"artMedium\": \"3D Render / Architectural Photography\",\n    \"renderStyle\": \"Photorealistic\",\n    \"artistReference\": \"Architectural Digest, Ikea Catalog style\",\n    \"genreStyle\": \"Interior Design / Lifestyle\",\n    \"influences\": \"Modern Scandinavian design, Tiny Home movement\"\n  },\n  \"technicalDetails\": {\n    \"resolution\": \"4K Ultra HD\",\n    \"focusQuality\": \"Tack sharp\",\n    \"lensEffects\": \"Minimal distortion\",\n    \"noiseGrain\": \"Clean digital\",\n    \"postProcessing\": \"Natural color correction, exposure balancing\"\n  },\n  \"negativePrompt\": \"blurry, low quality, distorted perspective, bad anatomy, watermark, text, noise, ugly, dark, messy, clutter, distorted furniture, missing windows, dry outside, bright sun\",\n  \"tags\": [\n    \"interior design\",\n    \"split-level\",\n    \"loft bed\",\n    \"apartment\",\n    \"rain\",\n    \"cozy\",\n    \"living room\",\n    \"architecture\",\n    \"home decor\",\n    \"photorealistic\",\n    \"staircase\",\n    \"garden view\",\n    \"hygge\",\n    \"studio apartment\",\n    \"modern\"\n  ],\n  \"aspectRatio\": \"9:16\"\n}",
+      "negative_prompt": "",
+      "model": "Nano Banana Pro",
+      "tags": [
+        "室内",
+        "建筑",
+        "JSON提示词",
+        "写实"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@ZifahPrompt",
+        "url": "https://x.com/ZifahPrompt/status/2024191015926772137"
+      },
+      "images": [
+        {
+          "file": "images/split-level-studio-apartment/001.webp.b64",
+          "thumb": "images/split-level-studio-apartment/001-thumb.webp.b64",
+          "width": 615,
+          "height": 1024,
+          "bytes": 51286,
+          "thumb_bytes": 12096,
+          "sha256": "d53b56bb3459ae9a5f801656658d5c60d6bd1ab7f6613fdb1415bc2050343102",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "blueprint-house-render",
+      "title": "蓝图与实景房屋对照图",
+      "prompt": "{\n  \"objective\": \"Create a split architectural visualization where the top is a detailed dark-themed blueprint and the bottom is a photorealistic house that matches the blueprint EXACTLY\",\n\n  \"aspect_ratio\": \"3:4\",\n\n  \"composition\": {\n    \"layout\": \"vertical split\",\n    \"top_section\": \"blueprint\",\n    \"bottom_section\": \"realistic render\",\n    \"alignment\": \"perfect structural correspondence between both sections\"\n  },\n\n  \"top_section\": {\n    \"type\": \"architectural blueprint\",\n    \"style\": \"dark luxury blueprint (similar to reference image 2)\",\n\n    \"visual_style\": {\n      \"background\": \"deep navy / charcoal blue\",\n      \"lines\": \"thin glowing beige/gold lines\",\n      \"walls\": \"slightly extruded 3D effect\",\n      \"labels\": \"clean modern sans-serif\",\n      \"lighting\": \"soft ambient glow\"\n    },\n\n    \"content\": {\n      \"rooms\": [\n        \"3 bedrooms (left, right, bottom-right)\",\n        \"central living room\",\n        \"kitchen + dining (top center)\",\n        \"2 bathrooms\",\n        \"garage (left side connected)\",\n        \"front porch\",\n        \"backyard pool with deck\"\n      ],\n      \"details\": [\n        \"furniture outlines (beds, sofa, dining table)\",\n        \"door swings and openings\",\n        \"window placements\",\n        \"circulation paths\",\n        \"exact proportions and spacing\"\n      ]\n    }\n  },\n\n  \"bottom_section\": {\n    \"type\": \"photorealistic house render\",\n\n    \"constraint\": \"MUST MATCH THE BLUEPRINT EXACTLY — no added, removed, or shifted rooms\",\n\n    \"architecture\": {\n      \"style\": \"modern single-story house\",\n      \"roof\": \"flat layered roof\",\n      \"materials\": [\n        \"smooth concrete walls\",\n        \"wood panel accents\",\n        \"large glass windows\"\n      ]\n    },\n\n    \"layout_mapping_rules\": [\n      \"garage must be on the left side exactly as blueprint\",\n      \"main entrance aligned with living room\",\n      \"pool positioned in backyard matching blueprint dimensions\",\n      \"window placements correspond to each room location\",\n      \"bedroom volumes visible externally in correct positions\"\n    ],\n\n    \"environment\": {\n      \"setting\": \"suburban neighborhood\",\n      \"elements\": [\n        \"green lawn\",\n        \"minimal landscaping\",\n        \"clean driveway leading to garage\",\n        \"pool deck matching blueprint footprint\"\n      ]\n    },\n\n    \"lighting\": {\n      \"time\": \"golden hour\",\n      \"style\": \"soft natural light with realistic shadows\"\n    },\n\n    \"camera\": {\n      \"angle\": \"slightly elevated front perspective\",\n      \"lens\": \"35mm architectural view\"\n    }\n  },\n\n  \"consistency_rules\": [\n    \"room positions must be identical between blueprint and render\",\n    \"no extra structures added in render\",\n    \"all doors and windows must align logically\",\n    \"pool size and placement must match exactly\",\n    \"garage placement must match blueprint\"\n  ],\n\n  \"style\": {\n    \"top\": \"architectural visualization (dark premium)\",\n    \"bottom\": \"photorealistic modern house\",\n    \"overall\": \"clean, high-end architectural presentation\"\n  },\n\n  \"negative_constraints\": [\n    \"no mismatch between blueprint and render\",\n    \"no extra rooms\",\n    \"no fantasy elements\",\n    \"no unrealistic proportions\",\n    \"no cluttered environment\"\n  ]\n}",
+      "negative_prompt": "",
+      "model": "Nano Banana Pro",
+      "tags": [
+        "建筑",
+        "蓝图",
+        "对照图",
+        "JSON提示词"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@craftian_keskin",
+        "url": "https://x.com/craftian_keskin/status/2040757362382798888"
+      },
+      "images": [
+        {
+          "file": "images/blueprint-house-render/001.webp.b64",
+          "thumb": "images/blueprint-house-render/001-thumb.webp.b64",
+          "width": 765,
+          "height": 1024,
+          "bytes": 75326,
+          "thumb_bytes": 16562,
+          "sha256": "ec4570be1d118d5ee8a5eed34c461b1c10b11dba6fb0cbf3194b9ae4a618dda6",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/blueprint-house-render/002.webp.b64",
+          "thumb": "images/blueprint-house-render/002-thumb.webp.b64",
+          "width": 683,
+          "height": 1024,
+          "bytes": 84640,
+          "thumb_bytes": 16288,
+          "sha256": "cf4fe9b271d176d43b3c390c17a7f76328bac81aaa4d40fa3bf109efc334475a",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "floor-plan-miniature",
+      "title": "户型图微缩场景模板",
+      "prompt": "An architectural floor plan of {BUILDING_TYPE} spread across a drafting table, with the spaces rising into inhabitable miniature. {ROOM_1} emerges with {FURNITURE_1} and {ACTIVITY_1} in progress, {ROOM_2} rises with {DESIGN_ELEMENT} and {HUMAN_MOMENT}, {ROOM_3} pushes up with {DETAIL_1} and {LIGHTING_1}. Walls exist as both lines and actual partitions simultaneously. Sight lines marked on the plan become actual views between spaces. The mechanical systems in the plan, HVAC, plumbing, electrical, pulse with invisible function. Human circulation patterns appear as ghosted movement trails. Architectural scale figures become actual tiny inhabitants living their tiny lives. Section cuts reveal vertical relationships. The architect's tools surround: scales, pencils, trace paper. Golden design studio light, the plan as promise and proof, 8K, architecture as life container.\n\nCheck ALTs for ideas 👇 @AdobeFirefly",
+      "negative_prompt": "",
+      "model": "Nano Banana 2",
+      "tags": [
+        "建筑",
+        "户型图",
+        "模板",
+        "微缩"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@AllaAisling",
+        "url": "https://x.com/AllaAisling/status/2029242137397678368"
+      },
+      "images": [
+        {
+          "file": "images/floor-plan-miniature/001.webp.b64",
+          "thumb": "images/floor-plan-miniature/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 572,
+          "bytes": 96506,
+          "thumb_bytes": 24070,
+          "sha256": "cea49c6b9bf6e5289554a8c3e26677073cb274aa47a5ab25874399feae5071cb",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/floor-plan-miniature/002.webp.b64",
+          "thumb": "images/floor-plan-miniature/002-thumb.webp.b64",
+          "width": 1024,
+          "height": 572,
+          "bytes": 110314,
+          "thumb_bytes": 25338,
+          "sha256": "ae22dfe365d6dcfedb27268cb9ed29f13a57cb5f23740b024df0b714e93edaef",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "edible-city-confectionery",
+      "title": "可食用甜点城市",
+      "prompt": "<instruction>\nAnalyze Input Variable:\nInput A is a Major City or Landmark.\nTranslate the city's architecture into Confectionery Textures:\nThe Icon: The tallest landmark (e.g., Empire State, Eiffel Tower) is made of a crisp, baked texture (Waffle, Gingerbread, or Wafer).\n The Skyline: Surrounding buildings are made of darker, solid sweets (Chocolate blocks, Brownies, or Layer Cake).\nThe Landscape: Parks are Green Marzipan or Mint; Soil is Cocoa Powder; Rivers are Caramel or Ganache.\n\n2. The \"Immutable\" Container (The Pass):\nGoal: A \"Chef's Table\" Plating Shot.\nThe Surface: A textured Black Slate Serving Board or Dark Granite Slab.\nThe Environment: A bustling, high-end commercial kitchen.\nBackground: Heavily blurred (Bokeh) stainless steel counters, hanging copper pots, and tiled walls. The background must scream \"Michelin Star Kitchen.\"\n\n3. The Composition (The Edible Diorama):\nLayout: A \"Work-in-Progress\" cityscape assembly.\nDetails:\nChocolate Architecture: Buildings must show \"bite\" textures or snapped edges, proving they are food.\nGarnish: Tiny sprigs of thyme or mint acting as \"trees\" in the parks.\nDebris: Artistic scattering of cocoa powder, crumb dust, and crushed nuts around the base of the buildings to simulate ground.\n\n4. The Narrative Action (The Finishing Touch):\nThe Hand: A human arm enters from the top or side, wearing a pristine White Chef's Coat and a Translucent Latex Glove.\nThe Grip: The hand is delicately holding the \"Icon\" (Input A's landmark) between thumb and forefinger.\nThe Moment: The chef is in the process of placing this final tower onto the slate to complete the city skyline.\n\n5. Lighting & Atmosphere:\nLighting:Heat Lamp / Pass Lighting. A warm, focused overhead light hitting the center of the plate, creating specular highlights on the chocolate and the chef's glove.\nProps: Plating tools (silver tweezers, palette knife) and small glass ramekins of sauce (caramel/coulis) sit out of focus in the foreground.\n\nOutput: ONE image, 1:1 Aspect Ratio, Macro Food Photography, Shallow Depth of Field, Delicious and Architectural.\n</instruction>",
+      "negative_prompt": "",
+      "model": "Nano Banana",
+      "tags": [
+        "城市",
+        "食物",
+        "创意",
+        "模板"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@Gdgtify",
+        "url": "https://x.com/Gdgtify/status/2006200845457674427"
+      },
+      "images": [
+        {
+          "file": "images/edible-city-confectionery/001.webp.b64",
+          "thumb": "images/edible-city-confectionery/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 100372,
+          "thumb_bytes": 27270,
+          "sha256": "d54ef3af9f98b23794f25b0e9bfaf7d5eb189465d884a6c27a8e77f6517bd987",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "split-canvas-design-poster",
+      "title": "上下分屏高级设计海报",
+      "prompt": "Transform my uploaded photo into a standalone, premium-quality 3:4 vertical design poster. Divide the entire canvas into two perfectly equal horizontal sections: the top half (50%) and the bottom half (50%). The upper section should feature realistic photography, while the lower section should present an abstract visual symbol derived from the core identity of the subject.\n\nTOP HALF – REALISTIC PHOTOGRAPHY\n\nPreserve the original subject's structure, realistic textures, natural lighting, shadows, and original color atmosphere. Apply only subtle, sophisticated color grading to achieve the aesthetic of fine-art photography and independent editorial publications.\n\nThe background may be naturally extended to fit the canvas, but never stretch, distort, or alter the original subject.\n\nBOTTOM HALF – ABSTRACT VISUAL IDENTITY\n\nExtract the photograph's essential visual characteristics: the subject's silhouette, structure, posture, and narrative relationships. Do not recreate the entire object. Instead, reduce it into a recognizable abstract visual symbol.\n\nUse geometric deconstruction, modular shapes, structured lines, negative space, and symbolic elements to create a central visual identity inspired by premium branding and experimental design systems.\n\nFocus on the subject's core character rather than minor details. Even with minimal geometric elements, the abstract symbol must remain visually connected to the original photograph.\n\nVISUAL STYLE & DESIGN LANGUAGE\n\nPost-digital graphic design, deconstructed Swiss design, generative symbol systems, and diagrammatic abstraction.\n\nBuild a systematic visual language using geometric modules, fine lines, circular trajectories, grids, micro-symbols, numerical indexing, and abstract nodes.\n\nCreate visual tension between:\n- Order × Imperfection\n- Precision × Handmade Traces\n- Digital × Analog\n- Rationality × Emotion\n\nAchieve strong visual recognition using the fewest possible elements. Keep everything minimal and avoid unnecessary complexity.\n\nCOMPOSITION & LAYOUT\n\nMaintain a highly restrained composition. The abstract symbol must be the sole visual focal point, positioned centrally or slightly off-center, surrounded by generous negative space.\n\nAvoid excessive icons, decorative elements, or infographic-style layouts.\n\nThe overall aesthetic should resemble the core visual identity of contemporary art institutions, architectural studios, experimental creative labels, and premium design brands.\n\nTYPOGRAPHY & DETAILS\n\nTypography should function only as a supporting system component, never as a dominant headline.\n\nYou may incorporate extremely small numbers, letters, or short phrases that interact with the abstract symbol through indexing and reference relationships.\n\nUse refined, restrained typography with the subtle annotation aesthetic of archival documents and experimental art publications.\n\nCOLOR SYSTEM\n\nExtract the signature colors from the original photograph and reinterpret them as a cohesive brand color system.\n\nIntroduce a small number of distinctive accent colors as functional visual codes, such as teal, blue, magenta, or orange, combined with gray-white or warm-white backgrounds for contrast.\n\nColors should function as systematic identifiers rather than decoration.\n\nAvoid chaotic color combinations, cheap neon effects, and generic commercial gradients.\n\nPRINT TEXTURE & MATERIALITY\n\nIncorporate subtle material effects inspired by:\n- Xerox texture\n- Risograph grain\n- Print registration errors\n- Scanner noise\n- Subtle paper texture\n\nAdd delicate printing misalignment, fine grain, scanning noise, and slightly imperfect edges to give the digital symbols the tactile quality of physical print.\n\nFINAL OBJECTIVE\n\nExtract an independent and self-contained visual DNA from the original photograph.\n\nThe final result should feel like a sophisticated, minimal, culturally meaningful abstract logo with a strong visual identity and systematic design language.",
+      "negative_prompt": "",
+      "model": "GPT Image 2.0",
+      "tags": [
+        "海报",
+        "转绘",
+        "分屏",
+        "设计"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@Sairah_0",
+        "url": "https://x.com/Sairah_0/status/2121488360317272128"
+      },
+      "images": [
+        {
+          "file": "images/split-canvas-design-poster/001.webp.b64",
+          "thumb": "images/split-canvas-design-poster/001-thumb.webp.b64",
+          "width": 768,
+          "height": 1024,
+          "bytes": 114434,
+          "thumb_bytes": 24990,
+          "sha256": "a7bfe47b371bc327a7db1b0bf99a66db3b111bc5262132eff7ee9c58670a62cd",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/split-canvas-design-poster/002.webp.b64",
+          "thumb": "images/split-canvas-design-poster/002-thumb.webp.b64",
+          "width": 768,
+          "height": 1024,
+          "bytes": 85812,
+          "thumb_bytes": 19610,
+          "sha256": "9697fc9d8579f55a5fd14fedbdba5d25233a34ce95332cadfe4ac4c827551f62",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "noir-cinematic-portrait",
+      "title": "未来黑色电影特写人像",
+      "prompt": "{\n  \"Objective\": \"Create a hyper-realistic cinematic close-up portrait with a futuristic noir aesthetic\",\n  \"PersonaDetails\": {\n    \"Subject\": {\n      \"Type\": \"Young man\",\n      \"Pose\": \"Side profile close-up\",\n      \"FacialFeatures\": {\n        \"Jawline\": \"Sharp and well-defined\",\n        \"FacialHair\": \"Subtle stubble\"\n      },\n      \"Expression\": \"Intense, focused\",\n      \"Wardrobe\": {\n        \"Suit\": \"Black tailored suit\",\n        \"Shirt\": \"Crisp white shirt\",\n        \"Tie\": \"Classic tie\"\n      }\n    }\n  },\n  \"Composition\": {\n    \"Framing\": \"Tight close-up\",\n    \"Angle\": \"Side profile\",\n    \"DepthOfField\": \"Shallow depth of field\",\n    \"Focus\": \"Ultra-sharp focus on facial features\"\n  },\n  \"LightingDesign\": {\n    \"LightingStyle\": \"Dramatic dual-tone neon lighting\",\n    \"WarmSide\": {\n      \"Color\": \"Orange neon\",\n      \"Effect\": \"Light streaks cutting across the background\",\n      \"Contribution\": \"Warm highlights and glow\"\n    },\n    \"CoolSide\": {\n      \"Color\": \"Blue neon\",\n      \"Effect\": \"Edge and rim lighting on face\",\n      \"Contribution\": \"Cool contrast and sculpting\"\n    }\n  },\n  \"MoodAndAtmosphere\": {\n    \"Tone\": \"Moody, intense, cinematic\",\n    \"Aesthetic\": \"Futuristic noir\",\n    \"Environment\": \"Dark studio background with neon accents\",\n    \"Glow\": \"Subtle cyberpunk-inspired light bloom\"\n  },\n  \"ArtDirection\": {\n    \"Style\": \"Hyper-realistic photography\",\n    \"SkinRendering\": \"Soft, natural skin texture\",\n    \"DetailLevel\": \"Ultra-detailed facial features\",\n    \"ColorGrading\": \"Cinematic, high-contrast neon grading\"\n  },\n  \"PhotographyStyle\": {\n    \"Genre\": \"Professional studio portrait photography\",\n    \"LightingQuality\": \"Studio-grade, controlled highlights\",\n    \"Resolution\": \"8K ultra-high resolution\",\n    \"ImageClarity\": \"Extremely sharp, clean detail\"\n  },\n  \"NegativePrompt\": [\n    \"cartoon\",\n    \"anime\",\n    \"painterly\",\n    \"overexposed highlights\",\n    \"flat lighting\",\n    \"blurry focus\",\n    \"plastic skin\",\n    \"distorted face\"\n  ],\n  \"ResponseFormat\": {\n    \"Type\": \"Single image\",\n    \"Orientation\": \"Portrait\",\n    \"AspectRatio\": \"2:3\"\n  }\n}",
+      "negative_prompt": "",
+      "model": "Nano Banana Pro",
+      "tags": [
+        "人像",
+        "电影感",
+        "JSON提示词",
+        "特写"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@thejoyanand",
+        "url": "https://x.com/thejoyanand/status/2008794983717839167"
+      },
+      "images": [
+        {
+          "file": "images/noir-cinematic-portrait/001.webp.b64",
+          "thumb": "images/noir-cinematic-portrait/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 40564,
+          "thumb_bytes": 10198,
+          "sha256": "f5f238fa14bc3fda512f3043fd899af5b0783ee13e1a23467816ef22760083b6",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/noir-cinematic-portrait/002.webp.b64",
+          "thumb": "images/noir-cinematic-portrait/002-thumb.webp.b64",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 41198,
+          "thumb_bytes": 8654,
+          "sha256": "797f87c3e6c5ca19a9b6d763dab403987220131110934f86d3a5c5403b5b2744",
           "encoding": "webp-base64"
         }
       ],
