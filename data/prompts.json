@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-23",
+  "count": 5,
+  "items": [
+    {
+      "id": "inventor-workbench-1903",
+      "title": "1903 发明家工作台",
+      "prompt": "A cluttered inventor's workbench in a wooden bicycle workshop in Dayton, Ohio, December 1903, lit by a single oil lamp and pale winter light from a frosted window. In the center, a large hand-drawn technical diagram of a biplane glider on yellowed paper, with labeled arrows and measurements in neat ink handwriting. Next to it, a folded newspaper with a readable headline. Scattered around: brass calipers, tiny screws, a spool of piano wire, wood shavings, a coffee cup leaving a ring stain, round spectacles reflecting the lamp flame, and a small wooden propeller model. Dust floating in the light beam, cracks in the varnish, fingerprints in the grease. Photorealistic, shot on a 50mm lens at f/2.8, shallow depth of field, warm amber and cold blue color contrast, museum-quality detail",
+      "negative_prompt": "",
+      "model": "Midjourney V9",
+      "tags": [
+        "写实",
+        "历史",
+        "室内",
+        "文字排版"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@dvorahfr",
+        "url": "https://x.com/dvorahfr/status/2130950427868844317"
+      },
+      "images": [
+        {
+          "file": "images/inventor-workbench-1903/001.webp.b64",
+          "thumb": "images/inventor-workbench-1903/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 573,
+          "bytes": 66914,
+          "thumb_bytes": 17840,
+          "sha256": "4fcf60e2354fb63392ab20f4c22482191bc8a32450c91671f7b426e293211702",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/inventor-workbench-1903/002.webp.b64",
+          "thumb": "images/inventor-workbench-1903/002-thumb.webp.b64",
+          "width": 1024,
+          "height": 573,
+          "bytes": 69762,
+          "thumb_bytes": 18838,
+          "sha256": "b77ecbbd0fb651d528e239696ad680277bfefdb49d5390800144030979a2803f",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "plexiglass-future-car",
+      "title": "透明有机玻璃未来汽车",
+      "prompt": "side view, plexiglass translucent futuristic car in a sharp studio, the body of the car is completely see-through soft aesthetic contrasting against the background, smooth curves and contours, deep textured off-road tires, soft studio lighting, high precision photography, blocks of text and layers of depth ordered neatly on the car, clean and sleek, accenting shadows, clear wiring and mechanical engineering contrasting inside the anatomy of the car --chaos 5 --ar 3:2 --quality 2 --stylize 850",
+      "negative_prompt": "",
+      "model": "Midjourney",
+      "tags": [
+        "汽车",
+        "产品",
+        "透明材质",
+        "影棚"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@Ror_Fly",
+        "url": "https://x.com/Ror_Fly/status/1903068674770014706"
+      },
+      "images": [
+        {
+          "file": "images/plexiglass-future-car/001.webp.b64",
+          "thumb": "images/plexiglass-future-car/001-thumb.webp.b64",
+          "width": 911,
+          "height": 1024,
+          "bytes": 56658,
+          "thumb_bytes": 15106,
+          "sha256": "5196853eadc1db5394973ff40376a1f1790dff6cb6415e426e5c75b57bcea954",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "3d-avatar-template",
+      "title": "3D 写实卡通头像模板",
+      "prompt": "3d realistic cartoon avatar, [front/profile view], [age, ethnicity and gender], [hair color and style], [eye color], [clothing], white background",
+      "negative_prompt": "",
+      "model": "Midjourney",
+      "tags": [
+        "模板",
+        "头像",
+        "3D",
+        "人物"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@prompt_mastery",
+        "url": "https://x.com/prompt_mastery/status/1691060263607222272"
+      },
+      "images": [
+        {
+          "file": "images/3d-avatar-template/001.webp.b64",
+          "thumb": "images/3d-avatar-template/001-thumb.webp.b64",
+          "width": 925,
+          "height": 924,
+          "bytes": 54154,
+          "thumb_bytes": 20102,
+          "sha256": "79d680817297b88655a2df81552c52884abe66e90c018d69b67000b3c79a8c65",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/3d-avatar-template/002.webp.b64",
+          "thumb": "images/3d-avatar-template/002-thumb.webp.b64",
+          "width": 920,
+          "height": 924,
+          "bytes": 39878,
+          "thumb_bytes": 15036,
+          "sha256": "c820900e827f5453dfc7fcd30aa3e5115ec83b6a540d88a6c8773a32230b30c7",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "long-exposure-scene",
+      "title": "长曝光动态画面",
+      "prompt": "/imagine long exposure image of [scene] --ar 16:9",
+      "negative_prompt": "",
+      "model": "Midjourney",
+      "tags": [
+        "长曝光",
+        "摄影",
+        "动态"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@artimindArt",
+        "url": "https://x.com/artimindArt/status/1727353086497206543"
+      },
+      "images": [
+        {
+          "file": "images/long-exposure-scene/001.webp.b64",
+          "thumb": "images/long-exposure-scene/001-thumb.webp.b64",
+          "width": 1024,
+          "height": 574,
+          "bytes": 29876,
+          "thumb_bytes": 9474,
+          "sha256": "5699d43a8f71e6a6b11b18842537567978f0c3357849d855edd1a543c7f281b1",
+          "encoding": "webp-base64"
+        },
+        {
+          "file": "images/long-exposure-scene/002.webp.b64",
+          "thumb": "images/long-exposure-scene/002-thumb.webp.b64",
+          "width": 1024,
+          "height": 574,
+          "bytes": 18550,
+          "thumb_bytes": 6124,
+          "sha256": "ddb42a1050518f651779b8489866636979ca61423b18f61d393861fc940a9fc3",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    },
+    {
+      "id": "lighting-portrait-template",
+      "title": "摄影布光短提示词模板",
+      "prompt": "晴天直射硬光，太阳从左上方照来，鼻影与下巴影边缘清晰。室外灰墙背景。参考图只用于同一人物和衣服。胸上肖像，3:4。保留真实皮肤纹理，T区反光随光源自然变化。",
+      "negative_prompt": "",
+      "model": "通用生图",
+      "tags": [
+        "模板",
+        "人像",
+        "布光",
+        "写实"
+      ],
+      "source": {
+        "platform": "X",
+        "author": "@nanyuan0412",
+        "url": "https://x.com/nanyuan0412/article/2104364396809953390"
+      },
+      "images": [
+        {
+          "file": "images/lighting-portrait-template/002.webp.b64",
+          "thumb": "images/lighting-portrait-template/002-thumb.webp.b64",
+          "width": 1024,
+          "height": 723,
+          "bytes": 92594,
+          "thumb_bytes": 18026,
+          "sha256": "717b4742e485e982d1d328db9dabecc404e1c96e200ff721c9629b51672a8d43",
+          "encoding": "webp-base64"
+        }
+      ],
+      "created_at": "2026-12-23",
+      "note": "提示词与示例图来自作者公开分享帖，压缩后收录并保留来源链接；如作者要求删除请联系仓库维护者。"
+    }
+  ],
+  "image_encoding": "WebP compressed, stored as .webp.b64 text because the GitHub connector pushes UTF-8 text; pages decode to Blob URLs at runtime."
+}
